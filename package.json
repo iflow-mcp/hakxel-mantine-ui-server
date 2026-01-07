@@ -1,8 +1,8 @@
 {
-  "name": "@hakxel/mantine-ui-server",
+  "name": "@iflow-mcp/hakxel_mantine_ui_server",
   "version": "0.1.0",
   "description": "MCP server for working with Mantine UI components - provides documentation, generation, and theme utilities",
-  "private": false,
+
   "type": "module",
   "bin": {
     "mantine-ui-server": "./build/index.js"
